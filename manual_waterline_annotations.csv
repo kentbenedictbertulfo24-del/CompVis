@@ -18,26 +18,26 @@ IMG_20261204_225940.jpg,High,675,995,Low,signal band 541-542 differs by 133px; f
 IMG_20261204_225941.jpg,High,682,1002,Low,signal band 542-542 differs by 140px; fresh used
 IMG_20261204_230104.jpg,High,562,882,Medium,signal band 573-575 corroborates
 long.jpg,High,562,882,Medium,signal band 573-575 corroborates
-low1.jpg,Low,1425,1745,Low,signal band 1494-1497 differs by 72px
-low10.jpg,Low,1285,1605,Low,signal band 1328-1329 differs by 44px
-low11.jpg,Low,1237,1557,Low,"verified: strip verdicts above@1270, below@1237"
-low12.jpg,Low,1255,1575,Low,"verified: strip verdicts above@1290, below@1255"
-low13.jpg,Low,1300,1620,Medium,"verified: strip verdicts above@1295, above@1315"
-low14.jpg,Low,1285,1605,Low,"verified: strip verdicts below@1285, on@1285"
-low15.jpg,Low,1285,1605,Low,"verified: strip verdicts on@1295, below@1268"
-low16.jpg,Low,1400,1720,Low,"verified: strip verdicts above@1410, above@1400"
-low17.jpg,Low,1295,1615,Medium,"verified: strip verdicts above@1295, below@1290"
-low18.jpg,Low,1295,1615,Low,"verified: strip verdicts on@1300, above@1295"
-low19.jpg,Low,1245,1565,Low,signal band 1379-1383 differs by 138px; fresh used
-low2.jpg,Low,1450,1770,Low,signal band 1492-1492 differs by 42px
-low20.jpg,Low,1232,1552,Low,signal band 1384-1389 differs by 157px; fresh used
-low4.jpg,Low,1310,1630,Low,signal band 1392-1393 differs by 83px
-low5.jpg,Low,1310,1630,Low,signal band 1397-1398 differs by 88px
-low6.jpg,Low,1450,1770,Low,"verified: strip verdicts above@1450, above@1470"
-low7.jpg,Low,1330,1650,Low,"verified: strip verdicts above@1330, on@1330"
-low8.jpg,Low,1335,1655,Low,"verified: strip verdicts on@1335, on@1335"
-low9.jpg,Low,1258,1578,Low,"verified: strip verdicts above@1258, below@1245"
-short.jpg,Low,1306,1626,Low,"verified: strip verdicts above@1306, above@1332"
+low1.jpg,Low,1404,1724,Medium,rev2: narrow-strip re-read of front-edge tip; stage2 y=1404
+low10.jpg,Low,1246,1566,Medium,rev2: narrow-strip re-read of front-edge tip; stage2 y=1246
+low11.jpg,Low,1247,1567,Low,rev2: narrow-strip re-read of front-edge tip
+low12.jpg,Low,1288,1608,Medium,rev2: narrow-strip re-read of front-edge tip; stage2 y=1288
+low13.jpg,Low,1288,1608,Low,rev2: narrow-strip re-read of front-edge tip
+low14.jpg,Low,1283,1603,Low,rev2: narrow-strip re-read of front-edge tip
+low15.jpg,Low,1288,1608,Low,rev2: narrow-strip re-read of front-edge tip
+low16.jpg,Low,1438,1758,Medium,rev2: narrow-strip re-read of front-edge tip; stage2 y=1438
+low17.jpg,Low,1292,1612,Low,rev2: narrow-strip re-read of front-edge tip
+low18.jpg,Low,1281,1601,Low,rev2: narrow-strip re-read of front-edge tip
+low19.jpg,Low,1286,1606,Medium,rev2: narrow-strip re-read of front-edge tip; stage2 y=1286
+low2.jpg,Low,1397,1717,Medium,rev2: narrow-strip re-read of front-edge tip; stage2 y=1397
+low20.jpg,Low,1286,1606,Medium,rev2: narrow-strip re-read of front-edge tip; stage2 y=1286
+low4.jpg,Low,1312,1632,Low,rev2: narrow-strip re-read of front-edge tip
+low5.jpg,Low,1316,1636,Medium,rev2: narrow-strip re-read of front-edge tip; stage2 y=1316
+low6.jpg,Low,1334,1654,Medium,rev2: narrow-strip re-read of front-edge tip; stage2 y=1334
+low7.jpg,Low,1345,1665,Medium,rev2: narrow-strip re-read of front-edge tip; stage2 y=1345
+low8.jpg,Low,1331,1651,Low,rev2: narrow-strip re-read of front-edge tip
+low9.jpg,Low,1262,1582,Low,rev2: narrow-strip re-read of front-edge tip
+short.jpg,Low,1300,1620,Low,rev2: narrow-strip re-read of front-edge tip
 IMG_20261204_230304.jpg,Medium,1115,1435,Low,"verified: strip verdicts above@1115, below@1080"
 IMG_20261204_230322.jpg,Medium,1064,1384,Low,"verified: strip verdicts below@1050, error@None"
 IMG_20261204_230323.jpg,Medium,1035,1355,Medium,signal band 1067-1068 corroborates
