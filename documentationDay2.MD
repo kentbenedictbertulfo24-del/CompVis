@@ -1,7 +1,7 @@
 # Water Level Detection Using Computer Vision
 ## Progress Documentation: Image Inspection and Preprocessing
 
-**Date:** December 3, 2026  
+**Date:** December 2, 2026  
 **Project:** Water Level Detection Using OpenCV and Python
 
 ---
